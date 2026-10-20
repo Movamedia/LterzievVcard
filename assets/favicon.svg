@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 30.6.0, SVG Export Plug-In . SVG Version: 9.03 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+<path d="M112,0h288c61.856,0,112,50.144,112,112v288c0,61.856-50.144,112-112,112H112C50.144,512,0,461.856,0,400V112
+	C0,50.144,50.144,0,112,0z"/>
+<g transform="translate(89.68,88.00) scale(1.12)">
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#F7F7F7" d="M0,200V100h34v3.2c18.212-6.715,38.648-2.728,53,10.34
+		c21.24-19.33,54.128-17.782,73.458,3.458c8.714,9.575,13.543,22.056,13.542,35.002v48h-34v-48c0-9.941-8.059-18-18-18
+		s-18,8.059-18,18v48H70v-48c0-9.941-8.059-18-18-18s-18,8.059-18,18v48H0z"/>
+	<circle fill="#DCEB7D" cx="244" cy="150" r="53"/>
+</g>
+</svg>
